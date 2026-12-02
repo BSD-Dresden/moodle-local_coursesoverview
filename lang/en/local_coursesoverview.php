@@ -78,6 +78,15 @@ $string['completed_lastseen'] = 'Course completed / Last seen';
 $string['completedparticipants'] = 'Completed Participants';
 $string['completiondisabled'] = 'Completion tracking is disabled in this course.';
 $string['completionrate'] = 'Completion rate (%)';
+$string['completions'] = 'Latest completions';
+$string['completions_desc'] = 'Every course completion on its own, over all courses, newest first. The mail only comes '
+    . 'once a course is complete, this page shows each completion as it happens.';
+$string['completionscount'] = '{$a} completions';
+$string['completionscount_one'] = '1 completion';
+$string['completionsdate'] = 'Completed on';
+$string['completionslastdays'] = 'Last {$a} days';
+$string['completionsnone'] = 'There are no course completions in this period.';
+$string['completionsperiod'] = 'Period';
 $string['completionstatus'] = 'Completion status';
 $string['correct'] = 'Correct';
 $string['correctafter'] = 'After';

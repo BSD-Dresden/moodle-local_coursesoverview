@@ -38,6 +38,12 @@ if ($hassiteconfig || has_capability('local/coursesoverview:view', context_syste
         new moodle_url('/local/coursesoverview/index.php'),
         'local/coursesoverview:view'
     ));
+    $ADMIN->add('localcoursesoverviewcategory', new admin_externalpage(
+        'localcoursesoverviewcompletions',
+        get_string('completions', 'local_coursesoverview'),
+        new moodle_url('/local/coursesoverview/completions.php'),
+        'local/coursesoverview:view'
+    ));
 }
 
 if ($hassiteconfig || has_capability('local/coursesoverview:createorder', context_system::instance())) {

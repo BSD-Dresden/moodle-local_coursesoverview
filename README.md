@@ -133,6 +133,17 @@ Organisatoren**. Organisatoren in
 Gruppen erfahren nur von ihren Gruppen. Beim Versand als Liste gibt es keine
 Info.
 
+## Letzte Abschlüsse
+
+**Schulungsverwaltung → Letzte Abschlüsse** listet jeden Kursabschluss
+einzeln, über alle Kurse, der neueste oben: Zeitpunkt, Name, Adresse, Kurs und
+bei Kursen aus einem Auftrag Firma und AB-Nummer. Wählbar sind die letzten 7,
+30, 90 oder 365 Tage oder alle; die Suche findet Name, Adresse, Kurs, Firma und
+AB-Nummer. Je Seite 50 Einträge, der Excel-Export enthält alles, was der Filter
+findet. Wo es eine Vorlage gibt, steht der Knopf „TB“ für die
+Teilnahmebestätigung dieser Person. Gelöschte Konten fehlen, ihre Abschlüsse
+sind mit dem Konto weg. Nötig ist `local/coursesoverview:view`.
+
 ## Teilnahmebestätigungen
 
 Unter **Einstellungen → Teilnahmebestätigungen** liegt eine allgemeine
@@ -233,6 +244,7 @@ delete.php            Bestätigung und Löschung von Kurs samt Konten
 lib.php               Eintrag im Kursmenü, Löschen auf der Profilseite
 orders.php            Eintrag eines gelöschten Auftrags entfernen
 certificate.php       Teilnahmebestätigungen eines Kurses als ZIP oder einzeln
+completions.php       Letzte Kursabschlüsse über alle Kurse
 settings.php          Admin-Baum und Einstellungen
 styles.css            Zeilenfarben
 ```

@@ -80,6 +80,15 @@ $string['completed_lastseen'] = 'Kurs abgeschlossen / Zuletzt im Kurs';
 $string['completedparticipants'] = 'Abgeschlossene Teilnehmer';
 $string['completiondisabled'] = 'Die Abschlussverfolgung ist in diesem Kurs deaktiviert.';
 $string['completionrate'] = 'Abschlussquote (%)';
+$string['completions'] = 'Letzte Abschlüsse';
+$string['completions_desc'] = 'Jeder Kursabschluss einzeln, über alle Kurse, der neueste oben. Die Mail kommt erst, wenn '
+    . 'ein Kurs ganz fertig ist, hier steht jeder Abschluss, sobald er passiert.';
+$string['completionscount'] = '{$a} Abschlüsse';
+$string['completionscount_one'] = '1 Abschluss';
+$string['completionsdate'] = 'Abgeschlossen am';
+$string['completionslastdays'] = 'Letzte {$a} Tage';
+$string['completionsnone'] = 'In diesem Zeitraum gibt es keine Kursabschlüsse.';
+$string['completionsperiod'] = 'Zeitraum';
 $string['completionstatus'] = 'Abschlussstatus';
 $string['correct'] = 'Korrigieren';
 $string['correctafter'] = 'Nachher';
