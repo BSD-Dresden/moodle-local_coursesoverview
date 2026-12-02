@@ -18,9 +18,10 @@
  * The latest course completions of single participants, over all courses.
  *
  * The mail about a completed course only comes once everybody is done. This
- * page shows each completion as it happens, newest first, with the course and
- * the company of its order, and the certificate of that person where there
- * is a template.
+ * page shows each completion as it happens, newest first, with its course,
+ * and the certificate of that person where there is a template. Company and
+ * order number are part of the course name, so on screen they need no column
+ * of their own; the export and the search still have them.
  *
  * @package    local_coursesoverview
  * @copyright  2026 BSD GmbH
@@ -179,7 +180,6 @@ $table->head = [
     get_string('name'),
     get_string('email'),
     get_string('course'),
-    get_string('ordercompany', 'local_coursesoverview'),
     '',
 ];
 foreach ($records as $record) {
@@ -193,14 +193,12 @@ foreach ($records as $record) {
         $certificates[$record->courseid] = certificate::available((int) $record->courseid);
     }
     $context = context_course::instance($record->courseid);
-    $company = s((string) $record->company) . ($record->abnr ? html_writer::div(s($record->abnr), 'small text-muted') : '');
 
     $table->data[] = [
         userdate($record->timecompleted, '%d.%m.%Y, %H:%M'),
         $name,
         s($record->email),
         html_writer::link($courseurl, format_string($record->coursename, true, ['context' => $context])),
-        $company,
         $certificates[$record->courseid] ? certificate::single_link((int) $record->courseid, (int) $record->userid) : '',
     ];
 }
