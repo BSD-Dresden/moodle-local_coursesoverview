@@ -138,7 +138,10 @@ Info.
 **Schulungsverwaltung → Letzte Abschlüsse** listet jeden Kursabschluss
 einzeln, über alle Kurse, der neueste oben: Zeitpunkt, Name, Adresse und Kurs.
 Firma und AB-Nummer stecken im Kursnamen und stehen nur im Export als eigene
-Spalten. Wählbar sind die letzten 7,
+Spalten. Dazu kommt die **Bearbeitungszeit**: die Zeit, die die Lernpakete des
+Kurses melden, über alle Versuche, plus die Dauer abgeschlossener Testversuche
+(`classes/worktime.php`). Ein offen gelassenes Fenster zählt mit, die Zahl zeigt
+also die Größenordnung. Im Export steht sie in Minuten. Wählbar sind die letzten 7,
 30, 90 oder 365 Tage oder alle; die Suche findet Name, Adresse, Kurs, Firma und
 AB-Nummer. Je Seite 50 Einträge, der Excel-Export enthält alles, was der Filter
 findet. Wo es eine Vorlage gibt, steht der Knopf „TB“ für die

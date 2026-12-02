@@ -35,6 +35,7 @@ use local_coursesoverview\certificate;
 use local_coursesoverview\export;
 use local_coursesoverview\helper;
 use local_coursesoverview\output;
+use local_coursesoverview\worktime;
 
 /** Rows per page. */
 const LOCAL_COURSESOVERVIEW_COMPLETIONS_PERPAGE = 50;
@@ -102,6 +103,11 @@ if ($download) {
     );
 }
 
+// Time spent in the course, for the rows at hand.
+$times = worktime::seconds(array_map(function ($record) {
+    return [$record->courseid, $record->userid];
+}, array_values($records)));
+
 // Excel, with everything the filter finds. Must run before any output is sent.
 if ($download) {
     $rows = [];
@@ -113,6 +119,7 @@ if ($download) {
             $record->coursename,
             (string) $record->company,
             (string) $record->abnr,
+            (int) round(($times[$record->courseid . '-' . $record->userid] ?? 0) / MINSECS) ?: '',
         ], 'bgcolor' => null];
     }
     $title = get_string('completions', 'local_coursesoverview');
@@ -123,6 +130,7 @@ if ($download) {
         get_string('course'),
         get_string('ordercompany', 'local_coursesoverview'),
         get_string('orderabnr', 'local_coursesoverview'),
+        get_string('completionsworktimeminutes', 'local_coursesoverview'),
     ], $rows, [[get_string('completionsperiod', 'local_coursesoverview'), $periods[$days]]]);
 }
 
@@ -180,6 +188,7 @@ $table->head = [
     get_string('name'),
     get_string('email'),
     get_string('course'),
+    get_string('completionsworktime', 'local_coursesoverview'),
     '',
 ];
 foreach ($records as $record) {
@@ -199,6 +208,7 @@ foreach ($records as $record) {
         $name,
         s($record->email),
         html_writer::link($courseurl, format_string($record->coursename, true, ['context' => $context])),
+        worktime::format($times[$record->courseid . '-' . $record->userid] ?? 0),
         $certificates[$record->courseid] ? certificate::single_link((int) $record->courseid, (int) $record->userid) : '',
     ];
 }

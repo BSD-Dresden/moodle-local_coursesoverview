@@ -80,7 +80,9 @@ $string['completiondisabled'] = 'Completion tracking is disabled in this course.
 $string['completionrate'] = 'Completion rate (%)';
 $string['completions'] = 'Latest completions';
 $string['completions_desc'] = 'Every course completion on its own, over all courses, newest first. The mail only comes '
-    . 'once a course is complete, this page shows each completion as it happens.';
+    . 'once a course is complete, this page shows each completion as it happens. The time spent is what the learning '
+    . 'packages report plus the duration of test attempts. A window left open counts as well, so it shows the order of '
+    . 'magnitude, not the minute.';
 $string['completionscount'] = '{$a} completions';
 $string['completionscount_one'] = '1 completion';
 $string['completionsdate'] = 'Completed on';
@@ -88,6 +90,8 @@ $string['completionslastdays'] = 'Last {$a} days';
 $string['completionsnone'] = 'There are no course completions in this period.';
 $string['completionsperiod'] = 'Period';
 $string['completionstatus'] = 'Completion status';
+$string['completionsworktime'] = 'Time spent';
+$string['completionsworktimeminutes'] = 'Time spent (min)';
 $string['correct'] = 'Correct';
 $string['correctafter'] = 'After';
 $string['correctback'] = 'Back to the participants';

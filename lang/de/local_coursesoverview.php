@@ -82,7 +82,9 @@ $string['completiondisabled'] = 'Die Abschlussverfolgung ist in diesem Kurs deak
 $string['completionrate'] = 'Abschlussquote (%)';
 $string['completions'] = 'Letzte Abschlüsse';
 $string['completions_desc'] = 'Jeder Kursabschluss einzeln, über alle Kurse, der neueste oben. Die Mail kommt erst, wenn '
-    . 'ein Kurs ganz fertig ist, hier steht jeder Abschluss, sobald er passiert.';
+    . 'ein Kurs ganz fertig ist, hier steht jeder Abschluss, sobald er passiert. Die Bearbeitungszeit ist die Zeit, die die '
+    . 'Lernpakete melden, plus die Dauer der Testversuche. Ein offen gelassenes Fenster zählt mit, sie zeigt also die '
+    . 'Größenordnung, nicht die Minute.';
 $string['completionscount'] = '{$a} Abschlüsse';
 $string['completionscount_one'] = '1 Abschluss';
 $string['completionsdate'] = 'Abgeschlossen am';
@@ -90,6 +92,8 @@ $string['completionslastdays'] = 'Letzte {$a} Tage';
 $string['completionsnone'] = 'In diesem Zeitraum gibt es keine Kursabschlüsse.';
 $string['completionsperiod'] = 'Zeitraum';
 $string['completionstatus'] = 'Abschlussstatus';
+$string['completionsworktime'] = 'Bearbeitungszeit';
+$string['completionsworktimeminutes'] = 'Bearbeitungszeit (min)';
 $string['correct'] = 'Korrigieren';
 $string['correctafter'] = 'Nachher';
 $string['correctback'] = 'Zurück zur Teilnehmerseite';
